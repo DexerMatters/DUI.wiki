@@ -9,4 +9,5 @@ DUI是一个轻量的文本标记语言，主要用来简化modpe中繁琐的ui�
 ### [整体](https://github.com/DexerMatters/DUI/wiki/DUI-整体)
 ### [封装](https://github.com/DexerMatters/DUI/wiki/DUI-封装)
 ### [JavaScript](https://github.com/DexerMatters/DUI/wiki/DUI-JavaScript)
+### [DUI导入](https://github.com/DexerMatters/DUI/wiki/DUI-DUI导入)
 ### [外部调用](https://github.com/DexerMatters/DUI/wiki/DUI-外部调用)
